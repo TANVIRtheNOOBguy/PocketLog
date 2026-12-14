@@ -336,6 +336,23 @@
         "diary": "Nervous System",
         "link": ""
       }
+    ],
+    "10-12-26": [
+      {
+        "subj": "Physiology II",
+        "diary": "Cardiac Muscle",
+        "link": ""
+      },
+      {
+        "subj": "Therapeutic exercise II",
+        "diary": "Group Therapy",
+        "link": ""
+      },
+      {
+        "subj": "Biomechanics",
+        "diary": "Force System",
+        "link": ""
+      }
     ]
   },
   "noticesData": [
