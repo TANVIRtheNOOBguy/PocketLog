@@ -278,7 +278,7 @@
         "link": ""
       }
     ],
-    "17-11-26 (Tuesday)": [
+    "17-11-26": [
       {
         "subj": "Biomechanics",
         "diary": "Janina",
@@ -290,28 +290,28 @@
         "link": ""
       }
     ],
-    "21-11-26 (Saturday)": [
+    "21-11-26": [
       {
         "subj": "Electrotherapy and Hydrotherapy",
         "diary": "Cryotherapy",
         "link": ""
       }
     ],
-    "22-11-26 (Sunday)": [
+    "22-11-26": [
       {
         "subj": "Anatomy II",
         "diary": "Nervous System",
         "link": ""
       }
     ],
-    "25-11-26 (Wednesday)": [
+    "25-11-26": [
       {
         "subj": "Therapeutic exercise II",
         "diary": "SDL EXAM NOTICE",
         "link": ""
       }
     ],
-    "30-11-26 (Monday)": [
+    "30-11-26": [
       {
         "subj": "Therapeutic exercise II",
         "diary": "SCI Topic",
@@ -323,40 +323,21 @@
         "link": ""
       }
     ],
-    "03-12-26 (Thursday)": [
+    "03-12-26": [
       {
         "subj": "Therapeutic exercise II",
         "diary": "SCI Topic",
         "link": ""
       }
     ],
-    "07-12-26 (Monday)": [
+    "07-12-26": [
       {
         "subj": "Anatomy II",
         "diary": "Nervous System",
         "link": ""
       }
     ],
-    "08-12-26 (Tuesday)": [
-      {
-        "subj": "Anatomy II",
-        "diary": "Nervous System",
-        "link": ""
-      }
-    ],
-    "09-12-26 (Wednesday)": [
-      {
-        "subj": "Biomechanics",
-        "diary": "Muscle Fiber",
-        "link": ""
-      },
-      {
-        "subj": "Orthopaedic and Rheumatology",
-        "diary": "Intro part 2 Sazal Sir",
-        "link": ""
-      }
-    ],
-    "10-12-26 (Thursday)": [
+    "10-12-26": [
       {
         "subj": "Physiology II",
         "diary": "Cardiac Muscle",
@@ -370,6 +351,37 @@
       {
         "subj": "Biomechanics",
         "diary": "Force System",
+        "link": ""
+      }
+    ],
+    "08-12-26": [
+      {
+        "subj": "Anatomy II",
+        "diary": "Nervous System",
+        "link": ""
+      }
+    ],
+    "09-12-26": [
+      {
+        "subj": "Biomechanics",
+        "diary": "Muscle Fiber",
+        "link": ""
+      },
+      {
+        "subj": "Orthopaedic and Rheumatology",
+        "diary": "Intro part 2 Sazal Sir",
+        "link": ""
+      }
+    ],
+    "12-12-26 (Saturday)": [
+      {
+        "subj": "Electrotherapy and Hydrotherapy",
+        "diary": "Cryotherapy",
+        "link": ""
+      },
+      {
+        "subj": "PT in orthopaedic",
+        "diary": "Spinal Cord",
         "link": ""
       }
     ]
